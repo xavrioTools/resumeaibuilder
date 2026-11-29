@@ -6,6 +6,8 @@ import {
 } from 'lucide-react';
 import { resumeTemplates, templateCategories } from '../data/templates';
 import { ResumeTemplate } from '../types/resume';
+import AdsterraNativeBanner from '../adstera/AdsterraNativeBanner';
+import ResponsiveBannerSlot from '../adstera/ResponsiveBannerSlot';
 
 interface LandingPageProps {
   onStartBuilding: () => void;
@@ -158,7 +160,8 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           </div>
         </div>
       </section>
-
+{/* Adsterra NativeBanner */}
+<AdsterraNativeBanner/>
       {/* 2. LIVE STATISTICS STRIP */}
       <section className="py-10 bg-white dark:bg-slate-900 border-y border-[#E9DEFF] dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -264,6 +267,9 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           ))}
         </div>
       </section>
+
+      {/* Adstera ResponsiveBannerSlot*/}
+      <ResponsiveBannerSlot/>
 
       {/* 4. 10 AI FEATURES SUITE */}
       <section className="py-20 bg-white dark:bg-slate-900 border-y border-[#E9DEFF] dark:border-slate-800">

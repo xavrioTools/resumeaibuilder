@@ -4,6 +4,7 @@ import {
   Search, TrendingUp, Download, ShieldCheck 
 } from 'lucide-react';
 import { resumeTemplates } from '../data/templates';
+import ResponsiveBannerSlot from '../adstera/ResponsiveBannerSlot';
 
 export const AdminPanel: React.FC = () => {
   const [activeTab, setActiveTab] = useState<'analytics' | 'users' | 'templates' | 'ai-usage' | 'payments' | 'downloads'>('analytics');
@@ -36,6 +37,10 @@ export const AdminPanel: React.FC = () => {
             System analytics, Gemini 3.8 Flash token telemetry, template inventory, and user metrics.
           </p>
         </div>
+
+
+{/* Adstera ResponsiveBannerSlot*/}
+      <ResponsiveBannerSlot/>
 
         {/* Tab Controls */}
         <div className="flex items-center gap-1.5 p-1 bg-white dark:bg-slate-900 border border-[#E9DEFF] dark:border-slate-800 rounded-2xl overflow-x-auto">

@@ -11,6 +11,7 @@ import { ResumeData, ThemePreset, LayoutMode, FontFamily, PhotoShape, SpacingMod
 import { TemplateRenderer } from './TemplateRenderer';
 import { themeConfigs } from '../data/themes';
 import confetti from 'canvas-confetti';
+import ResponsiveBannerSlot from '../adstera/ResponsiveBannerSlot';
 
 interface LiveCanvasEditorProps {
   resume: ResumeData;
@@ -368,6 +369,11 @@ export const LiveCanvasEditor: React.FC<LiveCanvasEditorProps> = ({
   };
 
   return (
+    <>
+    
+    {/* Adstera ResponsiveBannerSlot*/}
+      <ResponsiveBannerSlot/>
+    
     <div className="min-h-screen bg-[#F5F0FF] dark:bg-slate-950 flex flex-col transition-colors">
       {/* Top Canva/Figma Floating Controls Bar */}
       <div className="bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-[#E9DEFF] dark:border-slate-800 px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-3 sticky top-16 z-40 shadow-xs">
@@ -1441,5 +1447,6 @@ export const LiveCanvasEditor: React.FC<LiveCanvasEditorProps> = ({
         </div>
       )}
     </div>
+    </>
   );
 };

@@ -30,6 +30,8 @@ export const PremiumModal: React.FC<PremiumModalProps> = ({
   };
 
   return (
+    <>
+
     <div className="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4">
       <div className="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl max-w-xl w-full p-6 sm:p-8 space-y-6 relative overflow-hidden">
         {/* Glow backdrop */}
@@ -118,5 +120,6 @@ export const PremiumModal: React.FC<PremiumModalProps> = ({
         </div>
       </div>
     </div>
+    </>
   );
 };

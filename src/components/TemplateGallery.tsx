@@ -4,6 +4,8 @@ import { resumeTemplates, templateCategories } from '../data/templates';
 import { ResumeTemplate, ResumeData } from '../types/resume';
 import { TemplateRenderer } from './TemplateRenderer';
 import confetti from 'canvas-confetti';
+import AdsterraNativeBanner from '../adstera/AdsterraNativeBanner';
+import ResponsiveBannerSlot from '../adstera/ResponsiveBannerSlot';
 
 interface TemplateGalleryProps {
   onSelectTemplate: (template: ResumeTemplate) => void;
@@ -129,6 +131,10 @@ export const TemplateGallery: React.FC<TemplateGalleryProps> = ({
           </p>
         </div>
 
+
+{/* Adstera ResponsiveBannerSlot*/}
+      <ResponsiveBannerSlot/>
+
         {/* Upload Custom Template Banner */}
         <div className="bg-gradient-to-r from-[#0B5FFF]/10 via-[#7B61FF]/15 to-[#45D6FF]/10 rounded-3xl p-6 border-2 border-dashed border-[#7B61FF]/60 hover:border-[#7B61FF] transition-all bg-white dark:bg-slate-900">
           <input
@@ -215,6 +221,10 @@ export const TemplateGallery: React.FC<TemplateGalleryProps> = ({
             Showing <span className="text-[#0B5FFF] dark:text-[#45D6FF] tabular-nums font-black">{filtered.length}</span> of {resumeTemplates.length} templates
           </div>
         </div>
+
+
+      {/* Adsterra NativeBanner */}
+<AdsterraNativeBanner/>
 
         {/* Categories Strip */}
         <div className="flex items-center gap-1.5 overflow-x-auto pb-2 scrollbar-none">

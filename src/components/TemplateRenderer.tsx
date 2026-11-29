@@ -6,6 +6,7 @@ import {
   Briefcase, GraduationCap, Award, CheckCircle, Code, 
   Languages, FileText, HeartHandshake, BookOpen, Sparkles, Camera
 } from 'lucide-react';
+import AdsterraNativeBanner from '../adstera/AdsterraNativeBanner';
 
 interface TemplateRendererProps {
   resume: ResumeData;
@@ -415,6 +416,8 @@ export const TemplateRenderer: React.FC<TemplateRendererProps> = ({
   };
 
   return (
+    <>
+
     <div 
       className="relative flex justify-center w-full transition-transform duration-200"
       style={{ transform: `scale(${scale})`, transformOrigin: 'top center' }}
@@ -703,5 +706,10 @@ export const TemplateRenderer: React.FC<TemplateRendererProps> = ({
         )}
       </div>
     </div>
+   
+   {/* Adsterra NativeBanner */}
+<AdsterraNativeBanner/>
+
+    </>
   );
 };

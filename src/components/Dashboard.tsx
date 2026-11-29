@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import { ResumeData, ResumeTemplate } from '../types/resume';
 import { resumeTemplates } from '../data/templates';
+import ResponsiveBannerSlot from '../adstera/ResponsiveBannerSlot';
 
 interface DashboardProps {
   savedResumes: ResumeData[];
@@ -50,6 +51,11 @@ export const Dashboard: React.FC<DashboardProps> = ({
   ];
 
   return (
+    <>
+    
+{/* Adstera ResponsiveBannerSlot*/}
+      <ResponsiveBannerSlot/>
+
     <div className="min-h-screen bg-[#F5F0FF] dark:bg-slate-950 text-slate-900 dark:text-slate-100 py-10 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         {/* Header */}
@@ -225,5 +231,6 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
       </div>
     </div>
+    </>
   );
 };

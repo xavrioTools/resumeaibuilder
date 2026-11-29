@@ -8,6 +8,8 @@ import { ResumeData, ResumeTemplate, TemplateCategory } from '../types/resume';
 import { resumeTemplates, templateCategories } from '../data/templates';
 import { TemplateRenderer } from './TemplateRenderer';
 import confetti from 'canvas-confetti';
+import AdsterraNativeBanner from '../adstera/AdsterraNativeBanner';
+import ResponsiveBannerSlot from '../adstera/ResponsiveBannerSlot';
 
 interface ResumeCreationFlowProps {
   currentResume: ResumeData;
@@ -259,6 +261,11 @@ export const ResumeCreationFlow: React.FC<ResumeCreationFlowProps> = ({
   };
 
   return (
+    <>
+    
+{/* Adstera ResponsiveBannerSlot*/}
+      <ResponsiveBannerSlot/>
+
     <div className="min-h-screen bg-[#F5F0FF] dark:bg-slate-950 py-10 transition-colors">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         {/* Step Progress Bar */}
@@ -292,6 +299,10 @@ export const ResumeCreationFlow: React.FC<ResumeCreationFlowProps> = ({
             ))}
           </div>
         </div>
+
+{/* Adsterra NativeBanner */}
+<AdsterraNativeBanner/>
+
 
         {/* ================= STEP 1: CHOOSE METHOD ================= */}
         {step === 1 && (
@@ -834,5 +845,6 @@ export const ResumeCreationFlow: React.FC<ResumeCreationFlowProps> = ({
         )}
       </div>
     </div>
+    </>
   );
 };
